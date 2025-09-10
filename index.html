@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logoh.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css">
+    <title>Portfólio - Ramiriz Nóbrega</title>
+</head>
+<body>
+    <main>
+        <!-- Projeto 1 -->
+        <div class="item active" style="--background: #494c4e" data-project="1">
+            
+            <div class="project-content">
+                <div class="title">Landing Page / E-commerce</div>
+                <div class="description">Um projeto de e-commerce front-end que simula uma jornada de compra completa, desde a seleção de produtos até a finalização do pagamento. Desenvolvido com HTML5, CSS3 e JavaScript puro (Vanilla JS), com foco em design responsivo, usabilidade e interatividade.</div>
+                <img src="images/project-1.png" class="project-image" alt="Projeto 1">
+            </div>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="item" style="--background: #469bd2" data-project="2">
+            
+            <div class="project-content">
+                <div class="title">Helping – Plataforma de Financiamento Coletivo Segura</div>
+                <div class="description">Uma plataforma de financiamento coletivo inspirada em soluções reais de doação e crowdfunding. Seu objetivo é aliar tecnologia, usabilidade e segurança, oferecendo um ambiente confiável para campanhas de arrecadação.</div>
+                <img src="images/project-2.png" class="project-image" alt="Projeto 2">
+            </div>
+        </div>
+
+        <!-- Projeto 3 -->
+        <div class="item" style="--background: #764ba2" data-project="3">
+        
+            <div class="project-content">
+                <div class="title">Sistema de Gestão de Acesso a Eventos</div>
+                <div class="description">Este projeto demonstra a construção de um sistema web completo para controle de acesso e gestão de eventos, utilizando Python com Flask no backend e uma interface moderna desenvolvida com HTML, Tailwind CSS e JavaScript.</div>
+                <img src="images/projectf.png" class="project-image" alt="Projeto 3">
+            </div>
+        </div>
+
+        <!-- Projeto 4 -->
+        <div class="item" style="--background: #059669" data-project="3">
+        
+            <div class="project-content">
+                <div class="title">Portfólio Interativo – Apresentação de Projetos</div>
+                <div class="description">Portfólio pessoal desenvolvido do zero, com design moderno, animações fluidas e estrutura totalmente responsiva, pensado para destacar projetos de forma clara e interativa.</div>
+                <img src="images/project-3.png" class="project-image" alt="Projeto 3">
+            </div>
+        </div>
+
+        <!-- Navegação -->
+        <div class="arrow">
+            <button id="prev" aria-label="Projeto anterior"> &#8249; </button>
+            <button id="next" aria-label="Próximo projeto"> &#8250; </button>
+        </div>
+
+        <!-- Indicadores -->
+        <div class="indicators">
+            <span class="indicator active" data-index="0"></span>
+            <span class="indicator" data-index="1"></span>
+            <span class="indicator" data-index="2"></span>
+            <span class="indicator" data-index="3"></span>
+        </div>
+    </main>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
