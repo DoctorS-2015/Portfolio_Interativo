@@ -155,8 +155,8 @@ const projectsData = {
         techStack: "HTML5 • CSS3 • JavaScript puro (Vanilla JS)",
         technologies: ["HTML5", "CSS3", "JavaScript"],
         videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
-        liveUrl: "https://exemplo-dashboard.com",
-        githubUrl: "https://github.com/usuario/analytics-dashboard",
+        liveUrl: "https://portfolio-ramiriz.vercel.app/",
+        githubUrl: "https://github.com/DoctorS-2015/Portfolio_Interativo",
         images: [
             { src: "../images/port1.png", caption: "Visão geral do dashboard" },
             { src: "../images/portmob1.png", caption: "Mobile" },
