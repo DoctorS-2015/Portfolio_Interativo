@@ -1,6 +1,56 @@
 // Dados dos projetos
 const projectsData = {
+
     1: {
+        title: "Classificador De Emails + IA",
+        description: "Sistema web full-stack desenvolvido em Python para classificação automática de emails, capaz de categorizar mensagens como 'Produtivas' ou 'Improdutivas' e gerar respostas sugeridas",
+        fullDescription: `
+        <p>Sistema web full-stack desenvolvido em Python para classificação automática de emails, capaz de categorizar mensagens como 'Produtivas' ou 'Improdutivas' e gerar respostas sugeridas. A aplicação combina processamento de dados avançado, inteligência artificial e uma interface web responsiva para otimizar a produtividade na gestão de emails corporativos.</p>
+        <br>
+        <p><strong>Funcionalidades Principais</strong></p>
+        <p>O sistema oferece classificação inteligente de emails através de dois modos de operação distintos: um algoritmo heurístico local baseado em palavras-chave e um modo avançado que utiliza a API da OpenAI para análise semântica profunda.</p>
+        <p>A aplicação suporta processamento multi-formato, sendo capaz de extrair e analisar conteúdo de arquivos .mbox, .txt, .json e .pdf, proporcionando máxima flexibilidade na importação de dados. Além da classificação, o sistema gera respostas sugeridas automaticamente com base na categoria identificada, otimizando o tempo de resposta do usuário. A interface responsiva foi desenvolvida com design moderno e temas dinâmicos, oferecendo uma experiência otimizada tanto em desktop quanto em dispositivos móveis. Para garantir o uso eficiente de recursos externos, foi implementado um sistema de rate limiting que controla inteligentemente as requisições para APIs externas.</p>
+        <br>
+        <p><strong>Tecnologias Utilizadas</strong></p>
+        <p>O backend foi desenvolvido em Python 3.11 utilizando o microframework Flask para criação de APIs RESTful, com Gunicorn como servidor WSGI para ambientes de produção. A integração com inteligência artificial é realizada através da OpenAI API, especificamente o modelo GPT-4o-mini para análise semântica avançada.</p>
+        <p>Para processamento de dados, foram utilizadas bibliotecas especializadas como PyPDF2 para extração de texto de documentos PDF, BeautifulSoup4 para parsing de conteúdo HTML, a biblioteca nativa Mailbox para processamento de arquivos .mbox, e Pandas para manipulação eficiente de estruturas de dados.</p>
+        <p>O frontend foi construído com HTML5 semântico e estilizado com Tailwind CSS para garantir design responsivo e moderno. A interatividade é implementada com JavaScript vanilla, mantendo a aplicação leve e performática.</p>
+        <p>A estratégia de DevOps inclui deploy na plataforma Render, com configuração através de Procfile para definição de processos e requirements.txt para gestão automatizada de dependências.</p>
+        <br>
+        <p><strong>Arquitetura e Design Patterns</strong></p>
+        <p>O projeto implementa uma arquitetura MVC bem definida, garantindo separação clara entre modelo, visão e controle, o que facilita a manutenção e expansão do código. A modularidade é evidenciada pela separação da lógica de classificação em um módulo dedicado (classifier.py), promovendo reutilização e testabilidade.</p>
+        <p>Foi aplicado o Strategy Pattern para permitir alternância dinâmica entre diferentes modos de classificação, oferecendo flexibilidade operacional sem modificação do código principal. O sistema conta com tratamento robusto de exceções e implementação de fallbacks, garantindo estabilidade mesmo em cenários de falha. Todo o desenvolvimento seguiu princípios de Clean Code, com nomenclatura descritiva e estrutura de código legível.</p>
+        <br>
+        <p><strong>Destaques Técnicos</strong></p>
+        <p><i>Processamento Inteligente de Dados</i></p>
+        <p>Implementação de algoritmos de parsing capazes de extrair e normalizar texto de múltiplos formatos, incluindo decodificação de headers de email e limpeza de conteúdo HTML.</p>
+        <br>
+        <p><i>Sistema Híbrido de IA</i></p>
+        <p>Arquitetura flexível que permite alternar entre classificação baseada em regras heurísticas (rápida e gratuita) e modelos de linguagem avançados (precisão superior), com controle automático de rate limiting.</p>
+        <br>
+        <p><i>Preparação para Produção</i></p>
+        <p>Código estruturado para deploy em nuvem com configurações otimizadas de servidor, gestão de dependências e variáveis de ambiente.</p>
+        <br>
+        <p><strong>Resultados e Impacto</strong></p>
+        <p>O projeto demonstra significativa automação no processo de triagem de emails, reduzindo drasticamente o tempo gasto em classificação manual e permitindo foco em atividades de maior valor agregado. A escalabilidade da arquitetura permite processamento eficiente de grandes volumes de mensagens, tornando a solução viável para ambientes corporativos de diferentes portes.</p>
+        <p>A flexibilidade do sistema é evidenciada pelo suporte a múltiplas fontes de dados e modos de operação, adaptando-se a diferentes necessidades e orçamentos. A usabilidade foi priorizada no desenvolvimento da interface, resultando em uma ferramenta intuitiva que não requer conhecimento técnico específico para operação.</p>
+        `,
+        techStack: "Python • Flask •  OpenAI API • HTML/CSS • JavaScript • Gunicorn",
+        technologies: ["HTML5", "CSS3", "JavaScript", "Python(Flask)", "OpenAI API"],
+        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        liveUrl: "https://email-classifier-7w2g.onrender.com/",
+        githubUrl: "https://github.com/DoctorS-2015/Email_Classifier",
+        images: [
+            { src: "../images/project0.png", caption: "Página inicial do Classificador De Emails" },
+            { src: "../images/FreeAPI.png", caption: "Suporte para API Gratuita OpenAI" },
+            { src: "../images/modos.png", caption: "Modo Heurístico e Modo OpenAI" },
+            { src: "../images/processingia.png", caption: "Processamento De Emails" },
+            { src: "../images/classh.png", caption: "Classificação Do Modo Heurístico" },
+            { src: "../images/classai.png", caption: "Classificação Do Modo OpenAI" }
+        ]
+    },
+
+    2: {
         title: "Landing Page / E-Commerce",
         description: "Um projeto de e-commerce front-end que simula uma jornada de compra completa, desde a seleção de produtos até a finalização do pagamento. Desenvolvido com HTML5, CSS3 e JavaScript puro (Vanilla JS), com foco em design responsivo, usabilidade e interatividade.",
         fullDescription: `
@@ -46,7 +96,7 @@ const projectsData = {
             { src: "../images/flow-4.png", caption: "Checkout De Pagamento" }
         ]
     },
-    2: {
+    3: {
         title: "Helping – Plataforma de Financiamento Coletivo Segura",
         description: "Uma plataforma de financiamento coletivo inspirada em soluções reais de doação e crowdfunding. Seu objetivo é aliar tecnologia, usabilidade e segurança, oferecendo um ambiente confiável para campanhas de arrecadação.",
         fullDescription: `
@@ -99,7 +149,7 @@ const projectsData = {
             { src: "../images/flow-50.png", caption: "Login" }
         ]
     },
-    3: {
+    4: {
         title: "Sistema de Gestão de Acesso a Eventos",
         description: "Este projeto demonstra a construção de um sistema web completo para controle de acesso e gestão de eventos, nele o gestor poderá administrar quantos e quaisquer eventos previamente cadastrados",
         fullDescription: `
@@ -136,7 +186,7 @@ const projectsData = {
             { src: "../images/tela8.png", caption: "Visão Mobile 2" }
         ]
     },
-    4: {
+    5: {
         title: "Portfólio Interativo – Apresentação de Projetos",
         description: "Portfólio pessoal desenvolvido do zero, com design moderno, animações fluidas e estrutura totalmente responsiva, pensado para destacar projetos de forma clara e interativa.",
         fullDescription: `
@@ -259,6 +309,7 @@ function preloadImages() {
     const imageUrls = [
         'images/project-1.png',
         'images/project-2.png',
+        'images/project0.png',
         'images/project-3.jpg',
         'images/project-4.jpg',
         'images/tech-logos.png'
